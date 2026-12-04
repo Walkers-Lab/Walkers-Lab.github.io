@@ -11,6 +11,8 @@ tags:
   - M365 Admin
   - Custom Domain
 excerpt: "Step-by-step guide to adding a custom domain to Microsoft 365, covering domain verification and automatic DNS configuration via Cloudflare."
+redirect_from:
+  - /adding-a-domain-into-microsoft-365/
 header:
   teaser: /assets/images/adding-a-domain-into-microsoft-365/teaser.png
 ---

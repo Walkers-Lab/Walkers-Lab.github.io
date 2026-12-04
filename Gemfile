@@ -12,6 +12,7 @@ group :jekyll_plugins do
   gem "jekyll-sitemap"
   gem "jekyll-feed"
   gem "jekyll-include-cache"
+  gem "jekyll-redirect-from"
 end
 
 # Ruby 3.x no longer bundles these as default gems, so pin them explicitly.

@@ -43,6 +43,7 @@ plugins:
   - jekyll-sitemap
   - jekyll-feed
   - jekyll-include-cache
+  - jekyll-redirect-from
 
 # Pagination (classic jekyll-paginate — needs index.html, not index.md)
 paginate: 5

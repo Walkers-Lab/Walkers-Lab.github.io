@@ -11,6 +11,8 @@ tags:
   - Datastore
   - wget
 excerpt: "Use wget over SSH to download ISO files directly to a VMware ESXi datastore, avoiding the need to download locally and re-upload."
+redirect_from:
+  - /esxi-download-iso-files-via-ssh/
 header:
   teaser: /assets/images/esxi-download-iso-files-via-ssh/teaser.png
 ---

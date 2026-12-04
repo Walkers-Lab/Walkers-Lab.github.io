@@ -7,6 +7,8 @@ tags:
   - Intune
   - N-Able
 excerpt: "Step-by-step guide to packaging the N-Able N-sight RMM agent as a Win32 app and deploying it to Windows devices via Microsoft Intune."
+redirect_from:
+  - /deploying-n-able-n-sight-rmm-via-intune/
 header:
   teaser: /assets/images/n-able-rmm-teaser.png
 ---

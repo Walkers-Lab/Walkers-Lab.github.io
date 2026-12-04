@@ -10,6 +10,8 @@ tags:
   - Win32 App
   - Autopilot
 excerpt: "Step-by-step guide to packaging the Sophos Endpoint installer as a Win32 app and deploying it to Windows devices via Microsoft Intune."
+redirect_from:
+  - /deploying-sophos-endpoint-via-intune/
 header:
   teaser: /assets/images/deploying-sophos-endpoint-via-intune/teaser.png
 ---

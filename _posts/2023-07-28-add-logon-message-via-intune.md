@@ -9,6 +9,8 @@ tags:
   - Settings Catalog
   - Windows
 excerpt: "Configure a legal notice or welcome message that appears on the Windows login screen using an Intune Settings Catalog profile."
+redirect_from:
+  - /add-logon-message-via-intune/
 header:
   teaser: /assets/images/add-logon-message-via-intune/teaser.png
 ---

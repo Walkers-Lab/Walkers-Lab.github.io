@@ -10,6 +10,8 @@ tags:
   - CDN
   - Domain Setup
 excerpt: "Step-by-step guide to adding a domain to Cloudflare by updating your registrar's nameservers, covering the full process from registrar to Cloudflare activation."
+redirect_from:
+  - /adding-a-domain-to-cloudflare/
 header:
   teaser: /assets/images/adding-a-domain-to-cloudflare/teaser.png
 ---

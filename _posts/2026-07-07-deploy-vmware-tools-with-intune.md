@@ -7,6 +7,8 @@ tags:
   - Intune
   - vmWare
 excerpt: "How to deploy VMware Tools to virtual machines via Microsoft Intune, using a dynamic device group to automatically target VMware VMs."
+redirect_from:
+  - /deploy-vmware-tools-with-intune/
 header:
   teaser: /assets/images/deploy-vmware-tools-with-intune/teaser.png
 ---
