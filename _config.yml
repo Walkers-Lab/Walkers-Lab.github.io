@@ -2,7 +2,7 @@
 # Site settings
 # ---------------------------------------------------------------------------
 title: "Walkers Lab"
-logo: "/assets/images/logo.png"        # shown at the top-left (the text title is hidden via CSS)
+logo: "/assets/images/logo.svg"        # shown at the top-left (the text title is hidden via CSS)
 name: "Connor"
 description: "Practical write-ups on Intune, Microsoft 365, PowerShell, and homelab infrastructure by Connor."
 url: "https://walkerslab.co.uk"  # base hostname & protocol (no trailing slash)
@@ -29,7 +29,7 @@ lunr:
 # Leave empty to disable (e.g. so local builds don't report traffic).
 # ---------------------------------------------------------------------------
 cloudflare_analytics_token: "a6b65b7664a34a0486ed2b207129933d"
-og_image: "/assets/images/logo.png"
+og_image: "/assets/images/social-card.png"  # 1200x630 link preview; posts with a teaser use that instead
 
 # ---------------------------------------------------------------------------
 # Build settings
